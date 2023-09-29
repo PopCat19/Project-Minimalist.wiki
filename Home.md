@@ -101,9 +101,9 @@ In the project file, there are three pages. You're probably looking at the "Guid
 
 - The guides page will explain some stuff you can do in figma. 
 
-- The Gameplay Elements page contains all skin elements, you can navigate to it by clicking "Gameplay Elements" on the top left pages menu.
+- The Gameplay Elements page contains all skin elements; you can navigate to it by clicking "Gameplay Elements" on the top left pages menu.
 
-- The "Risk-Free Sandbox" page lets you experiment and modify layers without ruining the main elements. 
+- The "Sandbox" page lets you experiment and modify layers without ruining the main elements. 
 
 #### What layers can be edited and exported?
 
