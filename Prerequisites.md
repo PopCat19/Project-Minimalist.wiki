@@ -12,7 +12,6 @@ Click "Open Skin Folder" button in the menu to open the skin folder in file expl
 
 This folder will be the destination for exporting elements from figma. 
 
-
 ## Signing up and installing Figma Desktop. 
 
 Create an account in [figma](https://figma.com/downloads) (log in if you already have one) and download figma desktop app. 
