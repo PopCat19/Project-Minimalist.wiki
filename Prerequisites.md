@@ -2,7 +2,7 @@
 
 Download the latest skin and project files from [releases](https://github.com/PopCat19/Project-Minimalist/releases) 
 
-#### Importing skin into osu! and opening the skin file directory.
+## Importing skin into osu! and opening the skin file directory.
 
 Import the skin into osu! stable by opening the osk file. 
 
