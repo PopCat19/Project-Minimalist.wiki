@@ -1,4 +1,4 @@
-#### Prerequisites
+## Prerequisites
 
 1. Downloading the osu! skin and figma project files.
 
@@ -8,7 +8,7 @@
 
 4. Importing project file into figma.
 
-#### Explanation
+## Explanation
 
 1. Explanation of what's included in the project file.
 
@@ -16,7 +16,7 @@
 
 3. Explanation of color and effect local styles.
 
-#### Figma
+## Figma
 
 1. Navigating in Figma.
 
@@ -26,7 +26,7 @@
 
 4. Configuring and exporting elements in Figma.
 
-#### Finding your colors
+## Finding your colors
 
 1. Color palette overview.
 
@@ -34,7 +34,7 @@
 
 3. Applying colors to local styles.
 
-#### Skin.ini
+## Skin.ini
 
 1. Finding and opening skin.ini from file explorer.
 
@@ -42,18 +42,18 @@
 
 3. Editing colors and overlap values.
 
-#### Testing the skin
+## Testing the skin
 
 1. Applying skin changes in osu!
 
 2. Testing gameplay and looking for problems.
 
-#### Troubleshooting
+## Troubleshooting
 
 1. Common problems and fixes.
 
 2. Creating issue in github.
 
-#### FAQ
+## FAQ
 
 1. Common faq.
