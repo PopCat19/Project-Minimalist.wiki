@@ -1,4 +1,4 @@
-### Prerequisites
+#### Prerequisites
 
 1. Downloading the osu! skin and figma project files.
 
